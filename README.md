@@ -16,7 +16,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-pelumi.store-6366f1?style=for-the-badge&logoColor=white)](https://pelumi.store)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-pelumiogunmokun.store-6366f1?style=for-the-badge&logoColor=white)](https://pelumiogunmokun.store)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/princepelumiogunmokun)
 [![Email](https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princepelumiogunmokun@gmail.com)
 
@@ -43,7 +43,7 @@ My work spans:
 
 <br/>
 
-### 🌐 [pelumi.store](https://pelumi.store) — Personal Intelligence Hub
+### 🌐 [pelumiogunmokun.store](https://pelumiogunmokun.store) — Personal Intelligence Hub
 **`Astro` `TypeScript` `Notion API` `Vercel` `GA4`**
 
 My personal platform — part portfolio, part publication, part AI lab. Features live case studies, AI-assisted research publications, and a proprietary demand intelligence framework I built from scratch.
@@ -153,12 +153,12 @@ An internal AI-augmented system I built to produce institutional-quality marketi
 
 ## 📝 Latest Thinking
 
-> *I write about AI, business strategy, and building in Africa. Read everything at [pelumi.store/publications](https://pelumi.store/publications)*
+> *I write about AI, business strategy, and building in Africa. Read everything at [pelumiogunmokun.store/publications](https://pelumiogunmokun.store/publications)*
 
-- 🧠 **[The Human Moat](https://pelumi.store/publications)** — Why irreplaceable humans will win in an AI world
-- 🚀 **[AI-Assisted Breakthrough](https://pelumi.store/ai-breakthrough)** — 14 days of building with AI: what actually works
-- 📈 **[Demand Surplus Framework](https://pelumi.store/demand-lab)** — The system I use to find high-leverage market opportunities
-- 🌍 **[Africa 2050](https://pelumi.store/publications/africa-2050)** — My thesis on Africa's next chapter
+- 🧠 **[The Human Moat](https://pelumiogunmokun.store/publications)** — Why irreplaceable humans will win in an AI world
+- 🚀 **[AI-Assisted Breakthrough](https://pelumiogunmokun.store/ai-breakthrough)** — 14 days of building with AI: what actually works
+- 📈 **[Demand Surplus Framework](https://pelumiogunmokun.store/demand-lab)** — The system I use to find high-leverage market opportunities
+- 🌍 **[Africa 2050](https://pelumiogunmokun.store/publications/africa-2050)** — My thesis on Africa's next chapter
 
 ---
 
@@ -168,6 +168,6 @@ An internal AI-augmented system I built to produce institutional-quality marketi
 
 *"The future belongs to those who understand systems and build better ones."*
 
-**→ See everything I build at [pelumi.store](https://pelumi.store)**
+**→ See everything I build at [pelumiogunmokun.store](https://pelumiogunmokun.store)**
 
 </div>
