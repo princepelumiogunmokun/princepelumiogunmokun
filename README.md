@@ -1,10 +1,10 @@
 <!-- ══════════════════════════════════════════════════════════════════════ -->
-<!--                  PELUMI OGUNMOKUN — GitHub Profile README            -->
+<!--               PRINCE PELUMI OGUNMOKUN — GitHub Profile README            -->
 <!-- ══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Pelumi%20Ogunmokun&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Product%20Manager%20%E2%80%A2%20Ethical%20Hacker%20%E2%80%A2%20AI%20Builder&descAlignY=51&descAlign=50&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Prince%20Pelumi%20Ogunmokun&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineer%20%E2%80%A2%20Growth%20Strategist%20%E2%80%A2%20Cybersecurity%20Researcher&descAlignY=51&descAlign=50&descSize=16" width="100%"/>
 
 </div>
 
@@ -12,7 +12,7 @@
 
 <div align="center">
 
-> **📍 Building abundance at the intersection of technology, talent, and traditional businesses — from Africa.**
+> **📍 Building robust technology infrastructure at the intersection of humans, traditional businesses, and engineering.**
 
 <br/>
 
@@ -24,110 +24,58 @@
 
 ---
 
-## 🧠 Who I Am
-
-I'm a **Product Manager and Ethical Hacker** who builds at the intersection of AI, digital strategy, and real-world business. I don't just design products — I dissect systems, find leverage points, and build things that create compounding value.
-
-My work spans:
-- 🏗️ **Product Strategy** — from ideation to deployed, monetized digital products
-- 🔐 **Ethical Hacking & Security** — penetration testing, threat modelling, defensive architecture
-- 🤖 **AI-Augmented Workflows** — agentic systems, LLM orchestration, prompt engineering
-- 🏘️ **Real Estate Tech** — data-driven property intelligence platforms
-- ♻️ **Impact Tech** — gamified sustainability platforms solving Africa's e-waste crisis
-
----
-
-## 🚀 Featured Projects
-
-> *All work is demonstrated via live deployments — code is private by design.*
-
-<br/>
-
-### 🌐 [pelumiogunmokun.store](https://pelumiogunmokun.store) — Personal Intelligence Hub
-**`Astro` `TypeScript` `Notion API` `Vercel` `GA4`**
-
-My personal platform — part portfolio, part publication, part AI lab. Features live case studies, AI-assisted research publications, and a proprietary demand intelligence framework I built from scratch.
-
-- 📊 Notion-powered dynamic content pipeline (no CMS overhead)
-- 🎬 Native video integration with Mux streaming
-- 📰 AI-generated publications on business strategy & market dynamics
-- 🔒 Server-side API security hardening with Vercel Edge
-
-<br/>
-
-### 🏘️ KPSG Property Advisory — Real Estate Intelligence Platform
-**`HTML` `CSS` `JavaScript` `Notion` `Property Database`**
-
-End-to-end digital presence for a premium Abuja-based property advisory firm. Built a live property database synced with Notion, a branded identity system, and investor-grade design briefs.
-
-- 🗺️ Live property listings with Maitama market intelligence
-- 🎨 Full brand identity (logos, color systems, typography)
-- 📄 Automated PDF proposal generation from web components
-- 📡 Notion-backed CMS for zero-code property updates
-
-<br/>
-
-### ♻️ ReCircle — Gamified E-Waste Intelligence Platform
-**`TypeScript` `Next.js` `Gamification` `Reward Systems`**
-
-Nigeria produces 500,000 metric tons of e-waste annually. ReCircle turns that problem into a reward. A gamified platform where users earn points for responsible e-waste disposal, powered by QR-verified drop-off hubs.
-
-- 🎮 Behavioral gamification engine driving disposal habits
-- 📍 QR-verified "ReCircle Hubs" at partner locations
-- 💰 Reward system with real monetary incentives
-- 🌍 Designed for scale across West African markets
-
-<br/>
-
-### 🧪 Kampaign Labs (KL) — AI-Powered Growth Strategy Engine
-**`Python` `LLM Orchestration` `Prompt Engineering` `Agentic Systems`**
-
-An internal AI-augmented system I built to produce institutional-quality marketing strategy. Includes AI playbooks, content calendars, demand frameworks, and script toolkits — all generated and validated through custom agentic workflows.
-
-- 🤖 Multi-agent pipeline for content strategy generation
-- 📋 Structured playbooks for growth, ads, and demand capture
-- 🧬 Fine-tuned prompt chains for specific market contexts
-- 📈 Applied to real client campaigns with measurable outcomes
-
----
-
-## 💡 What I'm Exploring
-
-```
-📌 Agentic AI Systems         — Building autonomous workflows that think and act
-📌 Demand Intelligence        — Mapping what people want before they say it
-📌 Africa's Digital Economy   — Where the next billion-dollar opportunities live
-📌 Security-First Product Dev — Building products that can't be broken into
-```
-
----
-
-## 🛠️ Tech Stack
+## 📈 High-Impact Metrics
 
 <div align="center">
 
-**Languages & Frameworks**
+| **₦1.9B** | **250+** | **5+** |
+| :---: | :---: | :---: |
+| Assets Under Management | Businesses Trained | Live Projects Built |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+</div>
 
-**AI & Tooling**
+---
 
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion_API-000000?style=flat-square&logo=notion&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## 🧠 The Hybrid Persona
 
-**Security & Hacking**
+I am a global professional with a proven track record of driving measurable business value. I am intentionally diving into the high-end tech industry because I understand that the future of global business relies entirely on **robust technology infrastructure**. 
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Shell](https://img.shields.io/badge/Bash/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+As a **Computer Science undergraduate** and active tech learner, I blend years of experience helping businesses scale revenue with a deep, hands-on passion for **Software Engineering** and **Cybersecurity**.
+
+### Core Disciplines:
+- 🏗️ **Software Engineering** — Building fast, accessible web applications and robust backend logic with Python and JavaScript.
+- 🔐 **Cybersecurity** — Practical experience in ethical hacking, network security, and Linux administration.
+- 🤖 **AI & Automation** — Integrating LLM automation pipelines and building agentic systems to solve complex problems.
+- 📈 **Growth Strategy** — Diagnosing revenue gaps, building demand systems, and scaling business operations.
+
+---
+
+## 🚀 Featured Technical Projects
+
+### 💰 Django Expense Tracker
+**`Python` `Django` `PostgreSQL` `Bootstrap`**
+A comprehensive financial management application. Engineered the full database architecture, secure user authentication, and robust backend logic to track, categorize, and report financial data effectively.
+
+### 🏘️ KPSG Property Advisory
+**`HTML5` `CSS3` `JavaScript` `Responsive Design`**
+Designed and developed a responsive, high-end digital presence for a real estate firm. Focused on clean architecture and investor-grade technical presentation.
+
+### 🌐 [pelumiogunmokun.store](https://pelumiogunmokun.store)
+**`Astro` `Notion API` `Vercel` `TypeScript`**
+A fully dynamic portfolio site using Astro as a framework and Notion as a headless CMS. Deployed via a GitHub CLI push-to-deploy pipeline.
+
+### 🧪 Custom Inference Server
+**`Linux CLI` `Oracle Cloud` `REST API` `Docker`**
+Self-hosted a language model on Oracle Cloud ARM via Linux CLI. Managed the full deployment lifecycle including environment setup and exposing a local REST API endpoint.
+
+---
+
+## 🏢 Brands & Companies I've Worked With
+
+<div align="center">
+
+**Product Marketing School Africa** • **Cadamo Group** • **MSCUD Limited** • **Awaruut.com** 
+**Think Large Conference (TLC)** • **Eminent Educational Consult** • **J-MITE Property Guild**
 
 </div>
 
@@ -151,14 +99,11 @@ An internal AI-augmented system I built to produce institutional-quality marketi
 
 ---
 
-## 📝 Latest Thinking
+## 📝 Authored Publications
 
-> *I write about AI, business strategy, and building in Africa. Read everything at [pelumiogunmokun.store/publications](https://pelumiogunmokun.store/publications)*
-
-- 🧠 **[The Human Moat](https://pelumiogunmokun.store/publications)** — Why irreplaceable humans will win in an AI world
-- 🚀 **[AI-Assisted Breakthrough](https://pelumiogunmokun.store/ai-breakthrough)** — 14 days of building with AI: what actually works
-- 📈 **[Demand Surplus Framework](https://pelumiogunmokun.store/demand-lab)** — The system I use to find high-leverage market opportunities
-- 🌍 **[Africa 2050](https://pelumiogunmokun.store/publications/africa-2050)** — My thesis on Africa's next chapter
+- 📖 **The Business of Your Business** — A guide on diagnosing revenue gaps and building scalable demand systems.
+- 🌍 **Africa 2050** — Exploring the intersection of technology, youth entrepreneurship, and policy in Africa.
+- 🧪 **AI-Assisted Breakthrough** — A 14-day sprint framework for solving complex problems with LLMs.
 
 ---
 
@@ -168,6 +113,6 @@ An internal AI-augmented system I built to produce institutional-quality marketi
 
 *"The future belongs to those who understand systems and build better ones."*
 
-**→ See everything I build at [pelumiogunmokun.store](https://pelumiogunmokun.store)**
+**→ Full Portfolio: [pelumiogunmokun.store](https://pelumiogunmokun.store)**
 
 </div>
