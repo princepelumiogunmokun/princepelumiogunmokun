@@ -114,6 +114,7 @@ A strategic framework and coaching platform helping professionals leverage Gener
 - 📖 **The Business of Your Business** — A guide on diagnosing revenue gaps and building scalable demand systems.
 - 🌍 **Africa 2050** — Exploring the intersection of technology, youth entrepreneurship, and policy in Africa.
 - 🧪 **AI-Assisted Breakthrough** — A 14-day sprint framework for solving complex problems with LLMs.
+- 🧠 **[Vibewise](https://pelumiogunmokun.store/publications/vibewise)** — My strategic publication on building at the intersection of AI and business strategy to automate high-value workflows.
 
 ---
 
