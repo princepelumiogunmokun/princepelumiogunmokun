@@ -1,5 +1,7 @@
 <!-- ══════════════════════════════════════════════════════════════════════ -->
+
 <!--               PRINCE PELUMI OGUNMOKUN — GitHub Profile README            -->
+
 <!-- ══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
@@ -28,9 +30,9 @@
 
 <div align="center">
 
-| **₦1.9B** | **250+** | **5+** |
-| :---: | :---: | :---: |
-| Assets Under Management | Businesses Trained | Live Projects Built |
+|                 **₦1.9B**                 |   **250+**   |    **5+**    |
+| :----------------------------------------------: | :----------------: | :-----------------: |
+| Assets Under Management for JMITE Property Guild | Businesses Trained | Live Projects Built |
 
 </div>
 
@@ -38,11 +40,12 @@
 
 ## 🧠 The Hybrid Persona
 
-I am a global professional with a proven track record of driving measurable business value. I am intentionally diving into the high-end tech industry because I understand that the future of global business relies entirely on **robust technology infrastructure**. 
+I am a global professional with a proven track record of driving measurable business value. I am intentionally diving into the high-end tech industry because I understand that the future of global business relies entirely on **robust technology infrastructure**.
 
-As a **Computer Science undergraduate** and active tech learner, I blend years of experience helping businesses scale revenue with a deep, hands-on passion for **Software Engineering** and **Cybersecurity**.
+As a **Cybersecurity undergraduate** and active tech learner, I blend years of experience helping businesses scale revenue with a deep, hands-on passion for **Software Engineering** and **Cybersecurity**.
 
 ### Core Disciplines:
+
 - 🏗️ **Software Engineering** — Building fast, accessible web applications and robust backend logic with Python and JavaScript.
 - 🔐 **Cybersecurity** — Practical experience in ethical hacking, network security, and Linux administration.
 - 🤖 **AI & Automation** — Integrating LLM automation pipelines and building agentic systems to solve complex problems.
@@ -52,21 +55,28 @@ As a **Computer Science undergraduate** and active tech learner, I blend years o
 
 ## 🚀 Featured Technical Projects
 
+### 📱 Sellendar
+**`Co-Founder` `Product Strategy` `AI Workflows`**
+An AI-assisted content calendar designed exclusively for consultants. Sellendar helps professionals document their unique intellectual property and frameworks to produce authentic, high-value content through custom AI-augmented pipelines.
+
 ### 💰 Django Expense Tracker
+
 **`Python` `Django` `PostgreSQL` `Bootstrap`**
 A comprehensive financial management application. Engineered the full database architecture, secure user authentication, and robust backend logic to track, categorize, and report financial data effectively.
 
 ### 🏘️ KPSG Property Advisory
+
 **`HTML5` `CSS3` `JavaScript` `Responsive Design`**
 Designed and developed a responsive, high-end digital presence for a real estate firm. Focused on clean architecture and investor-grade technical presentation.
 
 ### 🌐 [pelumiogunmokun.store](https://pelumiogunmokun.store)
+
 **`Astro` `Notion API` `Vercel` `TypeScript`**
 A fully dynamic portfolio site using Astro as a framework and Notion as a headless CMS. Deployed via a GitHub CLI push-to-deploy pipeline.
 
-### 🧪 Custom Inference Server
-**`Linux CLI` `Oracle Cloud` `REST API` `Docker`**
-Self-hosted a language model on Oracle Cloud ARM via Linux CLI. Managed the full deployment lifecycle including environment setup and exposing a local REST API endpoint.
+### 🧠 Vibewise (AI-Assisted Breakthrough)
+**`AI Coaching` `LLM Orchestration` `Prompt Engineering`**
+A strategic framework and coaching platform helping professionals leverage Generative AI and "Cognitive Vibecoding" to solve complex problems and automate high-value workflows.
 
 ---
 
@@ -74,8 +84,8 @@ Self-hosted a language model on Oracle Cloud ARM via Linux CLI. Managed the full
 
 <div align="center">
 
-**Product Marketing School Africa** • **Cadamo Group** • **MSCUD Limited** • **Awaruut.com** 
-**Think Large Conference (TLC)** • **Eminent Educational Consult** • **J-MITE Property Guild**
+**Vibewise** • **Sellendar** • **Product Marketing School Africa** • **Cadamo Group** 
+**MSCUD Limited** • **Awaruut.com** • **Think Large Conference (TLC)** • **J-MITE Property Guild**
 
 </div>
 
@@ -86,7 +96,7 @@ Self-hosted a language model on Oracle Cloud ARM via Linux CLI. Managed the full
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=princepelumiogunmokun&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&count_private=true" height="165"/>
-&nbsp;&nbsp;
+  
 <img src="https://github-readme-streak-stats.herokuapp.com?user=princepelumiogunmokun&theme=tokyonight&hide_border=true&background=0D1117&ring=6366f1&fire=f97316&currStreakLabel=6366f1" height="165"/>
 
 </div>
@@ -113,6 +123,6 @@ Self-hosted a language model on Oracle Cloud ARM via Linux CLI. Managed the full
 
 *"The future belongs to those who understand systems and build better ones."*
 
-**→ Full Portfolio: [pelumiogunmokun.store](https://pelumiogunmokun.store)**
+**→ My Website: [pelumiogunmokun.store](https://pelumiogunmokun.store)**
 
 </div>
